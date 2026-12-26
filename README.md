@@ -42,4 +42,3 @@ This is a separate public component. It contains no personal account details, ap
 ## Status
 
 Personal development project. No monetization model is defined for API access or access to mods. API access and publication of further components remain subject to validation.
-

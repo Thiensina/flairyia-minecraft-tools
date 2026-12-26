@@ -1,0 +1,14 @@
+.env
+.env.*
+*.log
+__pycache__/
+*.py[cod]
+.venv/
+config/
+data/
+profiles/
+worlds/
+*.jar
+*.zip
+.openai/local/
+.openai/state/
